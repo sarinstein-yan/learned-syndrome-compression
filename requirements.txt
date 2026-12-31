@@ -1,0 +1,10 @@
+numpy
+scipy
+stim
+pymatching
+torch
+safetensors
+omegaconf
+pyyaml
+matplotlib
+pyvista
